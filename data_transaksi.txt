@@ -1,0 +1,6 @@
+01 | ID Transaksi: 109 | Total Bayar: Rp 205000
+02 | ID Transaksi: 110 | Total Bayar: Rp 145000
+01 | ID Transaksi: 111 | Total Bayar: Rp 240000
+02 | ID Transaksi: 112 | Total Bayar: Rp 647500
+01 | ID Transaksi: 101 | Total Bayar: Rp 360000
+01 | ID Transaksi: 115 | Total Bayar: Rp 130000
